@@ -22,8 +22,19 @@ git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 用40423226的名稱把https://github.com/40423226/2016fallcadp_hw的倉儲加入為子模組
 
 <h2>HTML文字</h2>
-<h1>h1</h1><h2>h2</h2><h3>h3</h3><h4>h4</h4><h5>h5</h5><h6>h6</h6>
-<H2 align="center">這裡是置中標題</H2>
+<h1>h1</h1>
+<h2>h2</h2>
+<h3>h3</h3>
+<h4>h4</h4>
+<h5>h5</h5>
+<h6>h6</h6>
+<pre>
+&lt;h1>h1&lt;/h1>
+&lt;h1>h1&lt;/h1>
+&lt;h1>h1&lt;/h1>
+&lt;h1>h1&lt;/h1>
+</pre>
+
 <p align="center">置中</p>
 <pre>&lt;p align="center">置中&lt;/p></pre>
 <p align="right">靠右</p>
