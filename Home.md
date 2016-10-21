@@ -26,4 +26,4 @@ git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 **粗體文字** 
 <pre><b>粗體字</b></pre>
 
-<h3>這裡是 Wibibi 標題 H3 所呈現的效果<br></h3>
+<code><h3>這裡是 Wibibi 標題 H3 所呈現的效果<br></h3></code>
