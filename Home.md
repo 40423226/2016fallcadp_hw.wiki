@@ -30,9 +30,11 @@ git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 <h6>h6</h6>
 <pre>
 &lt;h1>h1&lt;/h1>
-&lt;h1>h1&lt;/h1>
-&lt;h1>h1&lt;/h1>
-&lt;h1>h1&lt;/h1>
+&lt;h2>h2&lt;/h2>
+&lt;h3>h3&lt;/h3>
+&lt;h4>h4&lt;/h4>
+&lt;h5>h5&lt;/h5>
+&lt;h6>h6&lt;/h6>
 </pre>
 
 <p align="center">置中</p>
