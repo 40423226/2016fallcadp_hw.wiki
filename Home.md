@@ -3,9 +3,9 @@ cd <u>分支名稱</u>
 切換分支
 cd ..
 回到上一個分支
-git clone <u>倉儲網址</u> <u>分支名稱</u>
+<code>git clone <u>倉儲網址</u> <u>分支名稱</u>
 (例如:git clone https://github.com/40423226/2016fallcadp_hw.git 40423226)
-會新建一個40423226的資料夾,並把遠端資料存在裡面
+會新建一個40423226的資料夾,並把遠端資料存在裡面</code>
 git add -A
 git commit -m"<u>改版內容</u>"
 (例如:git commit -m"yen.leo updata")
