@@ -1,4 +1,4 @@
-<h1>指令</h1>
+<h2>指令</h2>
 cd <u>分支名稱</u>
 切換分支
 cd ..
@@ -21,6 +21,7 @@ git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 (例如:git submodule add -b gh-pages https://github.com/40423226/2016fallcadp_hw 40423226)
 用40423226的名稱把https://github.com/40423226/2016fallcadp_hw的倉儲加入為子模組
 
+<h2>HTML文字</h2>
 *斜體文字*, 以及 `單線文字`
 *斜體文字* <td>*斜體文字*</td>
 **粗體文字** 
