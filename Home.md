@@ -27,6 +27,7 @@ git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 **粗體文字** 
 <pre><b>粗體字</b></pre>
 <H2 align="center">這裡是置中標題</H2>
+<p align="center">置中</p>
 <pre>&lt;p align="center">置中&lt;/p></pre>
 <pre>&lt;p align="right">靠右&lt;/p></pre>
 <pre>&lt;b>粗體&lt;/b></pre>
