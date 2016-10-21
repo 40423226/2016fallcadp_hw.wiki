@@ -27,7 +27,4 @@ git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 **粗體文字** 
 <pre><b>粗體字</b></pre>
 
-<B>粗體字</B>標籤 &lt;B&gt; : 將標籤中的文字以粗体字形展示, 如 :<BR>
-      &lt;B&gt;It becomes bold.&lt;/B&gt; 其結果為
-      <B>It becomes bold.</B>
-<br>**0**</br>
+STEP4:【文字變化】</font></center>    <ol> <li>這個部分有許多標籤, 我在此就舉幾個常用的變化。如: <span class=importtext>&lt;u>底線&lt;/u>。</ol> <p align="center"> <table border=1 cellpadding="0" cellspacing="0" class=tableformat bordercolor=purple> <tr> <td bgcolor=003366><center><font size=2 color=white><b>程式碼</b></td> <td bgcolor=003366><center><font size=2 color=white><b>結果</b></td></tr> <tr> <td><span class=text>&lt;u>底線&lt;/u></td> <td><u>底線</u></td></tr> <tr> <td><span class=text>&lt;strike>橫線&lt;/strike></td> <td><strike>橫線</strike></td></tr> <tr> <td><span class=text>&lt;i>斜體&lt;/i></td> <td><i>斜體</i></td></tr> <tr> <td><span class=text>&lt;b>粗體&lt;/b></td> <td><b>粗體</b></td></tr> <tr> <td><span class=text>&lt;sup>上標&lt;/sup></td> <td><sup>上標</sup></td></tr> <tr> <td><span class=text>&lt;sub>下標&lt;/sub></td> <td><sub>下標</sub></td></tr>  <tr> <td><span class=text>&lt;strong>加強(粗體)&lt;/strong></td> <td><strong>加強(粗體)</strong></td></tr> <tr> <td><span class=text>&lt;em>加強(斜體)&lt;/em></td> <td><em>加強(斜體)</em></td></tr> <tr> <td><span class=text>&lt;small>縮小一級&lt;/small></td> <td><small>縮小一級</small></td></tr> </table>   <hr size=1 noshade color=cccccc><br> <center><font class="tutor">
