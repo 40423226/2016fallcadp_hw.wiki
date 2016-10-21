@@ -27,4 +27,4 @@ git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 **粗體文字** 
 <pre><b>粗體字</b></pre>
 
-&lt;u>底線&lt;/u>
+<pre>&lt;u>底線&lt;/u></pre>
