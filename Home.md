@@ -3,4 +3,4 @@ cd ＿＿＿
 切換分支
 cd ..
 回到上一個分支
-git clone ＿＿＿
+git clone ＿＿＿*倉儲網址*
