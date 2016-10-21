@@ -1,26 +1,39 @@
 <h2>指令</h2>
-<pre>cd <u>分支名稱</u></pre>
-<p>切換分支</p>
-<pre>cd ..</pre>
+<p>切換到2016fallcadp_hw的分支</p>
+<pre>cd <u>分支名稱</u>
+(例如:cd 2016fallcadp_hw)</pre>
+
 <p>回到上一個分支</p>
+<pre>cd ..</pre>
+
+<p>會新建一個40423226的資料夾,並把遠端資料存在裡面</p>
 <pre>git clone <u>倉儲網址</u> <u>分支名稱</u>
 (例如:git clone https://github.com/40423226/2016fallcadp_hw.git 40423226)</pre>
-<p>會新建一個40423226的資料夾,並把遠端資料存在裡面</p>
+
 <pre>git add -A</pre>
+
 <pre>git commit -m"<u>改版內容</u>"
 (例如:git commit -m"yen.leo updata")</pre>
+
 <pre>git push origin <u>分支名稱</u>
-(例如:git push origin gh-pages)</pre>
+
 <p>推送進端資料到遠端,並且指定推送到gh-pages的分支</p>
+(例如:git push origin gh-pages)</pre>
+
 <pre>git pull</pre>
-<pre>git rm <u>檔案名稱</u></pre>
+
 <p>收尋該檔案名稱,並逐一確認是否刪除</p>
-<pre>git rm <u>檔案名稱</u> -f</pre>
+<pre>git rm <u>檔案名稱</u></pre>
+
 <p>直接刪除所有該檔案名稱的檔案</p>
+<pre>git rm <u>檔案名稱</u> -f</pre>
+
+<p>用40423226的名稱把https://github.com/40423226/2016fallcadp_hw的倉儲加入為子模組</p>
 <pre>git submodule add -b gh-pages <u>子模組網址</u> <u>子模組名稱</u>
 (例如:git submodule add -b gh-pages https://github.com/40423226/2016fallcadp_hw 40423226)</pre>
-<p>用40423226的名稱把https://github.com/40423226/2016fallcadp_hw的倉儲加入為子模組</p>
+
 <h2>HTML文字</h2>
+
 <h1>h1</h1>
 <h2>h2</h2>
 <h3>h3</h3>
