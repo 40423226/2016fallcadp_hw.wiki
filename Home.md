@@ -15,9 +15,8 @@
 <pre>git commit -m"<u>改版內容</u>"
 (例如:git commit -m"yen.leo updata")</pre>
 
-<pre>git push origin <u>分支名稱</u>
-
 <p>推送進端資料到遠端,並且指定推送到gh-pages的分支</p>
+<pre>git push origin <u>分支名稱</u>
 (例如:git push origin gh-pages)</pre>
 
 <pre>git pull</pre>
